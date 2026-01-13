@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LucidPomodoro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+004395a5d5f8b1c6a689454757e7ba7ad0ff0969")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7881e9e7b1b0370a28dc194e0e3d48213f70711c")]
 [assembly: System.Reflection.AssemblyProductAttribute("LucidPomodoro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LucidPomodoro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
