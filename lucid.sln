@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LucidPomodoro", "LucidPomodoro\LucidPomodoro.csproj", "{0C69D6B7-8BB4-5E30-9AB3-22FC6AAD329F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C69D6B7-8BB4-5E30-9AB3-22FC6AAD329F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C69D6B7-8BB4-5E30-9AB3-22FC6AAD329F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C69D6B7-8BB4-5E30-9AB3-22FC6AAD329F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C69D6B7-8BB4-5E30-9AB3-22FC6AAD329F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A93F1E55-7A76-4F81-AA0D-30C35C69C9C1}
+	EndGlobalSection
+EndGlobal
