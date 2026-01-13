@@ -21,9 +21,7 @@ C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\rjsmcshtml
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\scopedcss\bundle\LucidPomodoro.styles.css
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\scopedcss\projectbundle\LucidPomodoro.bundle.scp.css
-C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\vrcz4hf456-{0}-v2o8j09g93-v2o8j09g93.gz
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\kc5qbdjbc3-{0}-61n19gt1b8-61n19gt1b8.gz
-C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\j84ss9atpa-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\scvrmvte1n-{0}-bqjiyaj88i-bqjiyaj88i.gz
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\l7813nzk2q-{0}-c2jlpeoesf-c2jlpeoesf.gz
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\ugfi3mlgtx-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -95,3 +93,6 @@ C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\refint\Luc
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\LucidPomodoro.pdb
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\LucidPomodoro.genruntimeconfig.cache
 C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\ref\LucidPomodoro.dll
+C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\LucidPomodoro.sourcelink.json
+C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\vrcz4hf456-{0}-oucg7e6iep-oucg7e6iep.gz
+C:\Users\Hanna\Documents\GitHub\lucid\LucidPomodoro\obj\Debug\net10.0\compressed\j84ss9atpa-{0}-gtv7la5rmo-gtv7la5rmo.gz
